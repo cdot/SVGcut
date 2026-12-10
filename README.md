@@ -95,7 +95,7 @@ Curve conversion happens when something is first selected, so don't expect
 to see any effect on existing operations.
 
 ### Shrinking/growing polygons (Offsetting)
-Offsetting is used when calculating paths for Inside, Outside, Perforate and pockecting operations. You can manipulate these settings to improve the accuracy/look of paths, trading accuracy off against software (and CNC) performance.
+Offsetting is used when calculating paths for Inside, Outside, Perforate and pocketing operations. You can manipulate these settings to improve the accuracy/look of paths, trading accuracy off against software (and CNC) performance.
 
 ## Gcode Generation
 
